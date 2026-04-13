@@ -7,7 +7,7 @@
 
 - 📫 How to reach me: **araohatk@gmail.com**
 
-- 📄 Know about my experiences: [https://drive.google.com/file/d/17Bg8bcRC2ePxmHWzno8eo9BTUdaJGsuH/view](https://drive.google.com/file/d/17Bg8bcRC2ePxmHWzno8eo9BTUdaJGsuH/view)
+- 📄 Know about my experiences: [[https://drive.google.com/file/d/17Bg8bcRC2ePxmHWzno8eo9BTUdaJGsuH/view](https://drive.google.com/file/d/17Bg8bcRC2ePxmHWzno8eo9BTUdaJGsuH/view](https://drive.google.com/file/d/1aAhvwyko_zp6UcVDPah6evz3ATQiq833/view?usp=sharing))
 
 - ⚡ Fun fact: **I can speak in 4 languages!**
 <!--
