@@ -43,10 +43,10 @@
 </p>
 
 <h3 class="section-heading" align="left">My most used languages:</h3>
-<p><img style="color:grey" align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=araohatkokate&show_icons=true&locale=en&layout=compact" alt="araohatkokate" /></p>
+<p><img style="color:grey" align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=araohatkokate&show_icons=true&locale=en&layout=compact" alt="araohatkokate"/></p>
 
 <h3 class="section-heading" align="center">My current github stats:</h3>
-<p>&nbsp;<img align="right" src="https://github-readme-stats.vercel.app/api?username=araohatkokate&show_icons=true&locale=en" alt="araohatkokate" /></p> 
+<p>&nbsp;<img align="right" src="https://github-readme-stats.vercel.app/api?username=araohatkokate&show_icons=true&locale=en" alt="araohatkokate"/></p> 
 
 
 
